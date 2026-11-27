@@ -2,4 +2,6 @@
 
 PowerShell scripts for sites, storage, permissions and sharing.
 
-No scripts have been added yet. Add each script in its own folder with a README explaining setup and usage.
+| Script | Description |
+|---|---|
+| [Compare SharePoint Site Storage Reports](Compare-Site-Storage/README.md) | Export site storage values from latest and prior-date Graph reports side by side. Historical storage semantics remain unverified. |
