@@ -1,0 +1,16 @@
+# Tenant-specific configuration and customised script copies
+local/
+*.local.ps1
+.env
+.env.*
+
+# Generated reports and logs
+output/
+logs/
+*.log
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
