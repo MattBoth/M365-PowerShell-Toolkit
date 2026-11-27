@@ -1,4 +1,4 @@
-# Set Public Teams to Private
+# Change Workspace Privacy From Public to Private
 
 Change selected public Microsoft Teams to private using a manually entered list of their main SharePoint site URLs.
 
@@ -37,25 +37,25 @@ Run these commands from the folder containing your configured script. At startup
 Preview current visibility and proposed changes:
 
 ```powershell
-.\Set-PublicTeamsToPrivate.ps1
+.\Set-WorkspacePrivacyToPrivate.ps1
 ```
 
 Exercise WhatIf behaviour:
 
 ```powershell
-.\Set-PublicTeamsToPrivate.ps1 -Apply -WhatIf
+.\Set-WorkspacePrivacyToPrivate.ps1 -Apply -WhatIf
 ```
 
 Submit changes:
 
 ```powershell
-.\Set-PublicTeamsToPrivate.ps1 -Apply
+.\Set-WorkspacePrivacyToPrivate.ps1 -Apply
 ```
 
 Optionally export the returned results to an existing output directory:
 
 ```powershell
-.\Set-PublicTeamsToPrivate.ps1 -Apply |
+.\Set-WorkspacePrivacyToPrivate.ps1 -Apply |
     Export-Csv -Path .\TeamVisibilityResults.csv -NoTypeInformation -Encoding UTF8
 ```
 

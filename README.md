@@ -6,7 +6,7 @@ A collection of PowerShell scripts for managing and reporting on Microsoft 365 t
 
 | Script | Service | Description |
 |---|---|---|
-| [Set-PublicTeamsToPrivate](Teams/Set-PublicTeamsToPrivate/README.md) | Teams | Change selected public Teams to private using SharePoint site URLs. |
+| [Change Workspace Privacy From Public to Private](Teams/Change-Workspace-Privacy-From-Public-to-Private/README.md) | Teams | Change selected public Teams to private using SharePoint site URLs. |
 
 ## Browse by service
 
