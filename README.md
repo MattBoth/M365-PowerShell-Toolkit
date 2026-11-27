@@ -7,6 +7,7 @@ A collection of PowerShell scripts for managing and reporting on Microsoft 365 t
 | Script | Service | Description |
 |---|---|---|
 | [Change Workspace Privacy From Public to Private](Teams/Change-Workspace-Privacy-From-Public-to-Private/README.md) | Teams | Change selected public Teams to private using SharePoint site URLs. |
+| [Export All Teams and Workspace Privacy to CSV](Teams/Export-Teams-Inventory/README.md) | Teams | Export Team display names, GUIDs, SharePoint site URLs and privacy status to CSV. |
 
 ## Browse by service
 
