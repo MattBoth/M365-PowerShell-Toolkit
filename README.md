@@ -11,6 +11,7 @@ A collection of PowerShell scripts for managing and reporting on Microsoft 365 t
 | [Compare SharePoint Site Storage Reports](SharePoint/Compare-Site-Storage/README.md) | SharePoint | Compare latest and prior-date Graph report storage values, with historical validation flags. |
 | [Export Microsoft 365 Users and Line Managers](Entra/Export-M365-Users/README.md) | Entra | Export directory user properties and manager details, including manager email, to CSV. |
 | [Identify Organisational Asset Libraries](SharePoint/Identify-Organisational-Asset-Libraries/README.md) | SharePoint | Display registered organisational asset libraries using SPO Management Shell. |
+| [Add an Organisational Asset Library](SharePoint/Add-Organisational-Asset-Library/README.md) | SharePoint | Register an existing image or Office template asset library using interactive prompts. |
 
 ## Browse by service
 
